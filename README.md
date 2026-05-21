@@ -1,2 +1,2 @@
 # RHS-Tennis-Program
-A RHS tennis page that posts practices, games, and special events for both high schools, and serves as a information board for middle school feeder schools.
+A RHS tennis page that posts practices, games, and special events, while also serving as a information board for feeder schools and other schools in HCPS.
